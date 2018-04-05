@@ -119,7 +119,7 @@
         },
         "start_date": {
             "description": "2018-04-04T15:00:00Z",
-            "type": "string"
+            "type": "date-time format RFC3339"
         },
         "price_per_seat": {
             "description": "15 (dollars)",
