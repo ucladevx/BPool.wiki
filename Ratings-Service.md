@@ -18,10 +18,10 @@
         "minimum": 0,
         "maximum": 5
     },
-	"rater_id": {
-		"description": "the rater's id",
-		"type": "string"
-	}
+    "rater_id": {
+	"description": "the rater's id",
+	"type": "string"
+    },
     "ratee_id": {
 	    "description": "the ratee's id",
         "type": "string",
