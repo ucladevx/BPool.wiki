@@ -16,10 +16,10 @@
         "description": "profile image",
         "type": "string"
     },
-	"auth_level": {
-		"description": "the level at which the user is authorized",
-		"type": "int"
-	}
+    "auth_level": {
+	"description": "the level at which the user is authorized",
+	"type": "int"
+    },
     "created_at": {
         "type": "string",
         "format": "date-time in RFC3339 format"
