@@ -163,7 +163,7 @@ TODO
 
 **Response**
 
-Status Code: 201
+Status Code: 202
 
 ```json
 {
