@@ -118,9 +118,8 @@
             "type": "float",
         },
         "start_date": {
-            "description": "",
-            "type": "string",
-            "format": "2018-04-04T15:00:00Z"
+            "description": "2018-04-04T15:00:00Z",
+            "type": "string"
         },
         "price_per_seat": {
             "description": "15 (dollars)",
