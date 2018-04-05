@@ -59,6 +59,7 @@
         "format": "date-time in RFC3339 format"
     }
 }
+```
 
 # Endpoints
 
