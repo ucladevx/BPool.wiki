@@ -31,6 +31,12 @@
 }
 ```
 
+### Auth Level
+These are represented as ints
+
+0. User
+1. Admin 
+
 # Endpoints
 
 ## List: GET /api/v1/users/
