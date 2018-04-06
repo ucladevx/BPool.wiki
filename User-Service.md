@@ -33,9 +33,28 @@
 
 ### Auth Level
 These are represented as ints
-
+```
 0. User
 1. Admin 
+```
+
+## Token Claims
+```json
+{
+    "id": {
+        "description": "Unique identifier",
+        "type": "string"
+    },
+    "email": {
+        "description": "user's email",
+        "type": "string"
+    },
+    "auth_level": {
+        "description": "the user's current auth level high, 0 is least priviliged",
+        "type": "int"
+    }
+}
+```
 
 # Endpoints
 
