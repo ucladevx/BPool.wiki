@@ -89,12 +89,16 @@ Get information about the current user
 }
 ```
 
-## Create: GET /api/v1/login
+## Create: POST /api/v1/login
 
 **Request**
-Query Param:
 ```
-token: token provided by google oAuth
+{
+    "token": {
+        "description": "token string provided by google oAuth",
+        "type": "string"
+    }
+}
 ```
 
 **Response**
