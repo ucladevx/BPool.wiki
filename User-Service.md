@@ -61,6 +61,13 @@ These are represented as ints
 ## List: GET /api/v1/users/
 
 Authorization: Admin
+**Request**
+Optional Query Params
+
+```
+limit : an integer between 1 and 100 for the number of entities to return, default = 15
+last : the id of the last entity on the last seen page, default = ''
+```
 
 **Response**
 ```json
